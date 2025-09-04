@@ -14,5 +14,17 @@ Each simulation is run over 5 seeds
 # Optimizations
 A line is commented out that will produce and print the image of the grid as it changes the number of rods, as producing this image slows down the project tremendously, however for tracking purposes it can be uncommented.
 
+# Images
+Black/White non-percolating grid: <img width="533" height="533" alt="image" src="https://github.com/user-attachments/assets/dcedda54-143d-41ec-84e6-097134833234" />
+
+Organised Clusters: <img width="1925" height="1891" alt="Figure 2025-01-15 165802" src="https://github.com/user-attachments/assets/365ca347-8173-4704-a9cd-e3fc9b96db8f" />
+
+Percolating cluster size (number of rods) vs rod number density: <img width="738" height="511" alt="image" src="https://github.com/user-attachments/assets/6c1ecbdd-41d8-49b2-98de-dee76e42ead5" />
+
+
+
+
+
+
 
 
